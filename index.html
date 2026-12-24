@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamurai — Macro Sentiment &amp; Market Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Kamurai Logo" class="brand-logo" />
+        <div class="brand-text">
+          <h1>Macro Sentiment Tracker</h1>
+          <p class="subtitle">Automated FRED, Yahoo Finance &amp; Macro Releases — Stats &amp; Growth</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="view-toggle" role="tablist" aria-label="Timeframe View">
+          <button id="btn-weekly" class="toggle-btn active" role="tab" aria-selected="true">Weekly View</button>
+          <button id="btn-monthly" class="toggle-btn" role="tab" aria-selected="false">Monthly View</button>
+        </div>
+        <div class="meta-pill">
+          <span class="dot-live"></span>
+          <span id="updated-at">Loading data…</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-header">
+          <h2>Market Indices</h2>
+          <span id="indices-subtitle" class="section-sub">Week-over-week &amp; weekly path</span>
+        </div>
+        <div id="indices-grid" class="indices-grid"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Macro Sentiment Indicators (7)</h2>
+          <span id="indicators-subtitle" class="section-sub">Growth &amp; direction — no scoring</span>
+        </div>
+        <div id="indicators-grid" class="indicators-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Data sources: FRED (<code>BAMLH0A0HYM2</code>, <code>IC4WSA</code>, <code>ICSA</code>, <code>DFII10</code>, <code>T10YIE</code>, <code>DGS10</code>),
+        Yahoo Finance (<code>HG=F</code>, <code>GC=F</code>, <code>^GSPC</code>, <code>^NDX</code>, <code>^DJI</code>, <code>^RUT</code>),
+        TradingEconomics (ISM PMI), FactSet Earnings Insight, The Conference Board.
+      </p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
