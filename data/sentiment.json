@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25 02:41 UTC",
+  "updated_at_utc": "2026-12-25 07:05 UTC",
   "indices": {
     "spx500": {
       "name": "SPX500",
@@ -998,19 +998,19 @@
       "status": "live",
       "unit": "ratio",
       "ma20": 1.471,
-      "vs_ma20_pct": 2.76,
+      "vs_ma20_pct": 1.72,
       "direction": "up",
       "note": "Above 20-day avg (1.471) = growth beating fear.",
-      "latest": 1.512,
+      "latest": 1.496,
       "latest_date": "2026-12-24",
       "prev_month_close": 1.49,
       "prev_month_date": "2026-11-30",
       "prev_week": 1.449,
       "prev_week_date": "2026-12-17",
-      "wow_abs": 0.063,
-      "wow_pct": 4.34,
-      "mtd_abs": 0.022,
-      "mtd_pct": 1.47,
+      "wow_abs": 0.047,
+      "wow_pct": 3.23,
+      "mtd_abs": 0.006,
+      "mtd_pct": 0.39,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -1035,7 +1035,7 @@
         {
           "label": "Latest",
           "date": "2026-12-24",
-          "value": 1.512
+          "value": 1.496
         }
       ],
       "monthly_history": [
@@ -1067,7 +1067,7 @@
         {
           "month": "2026-12",
           "date": "2026-12-24",
-          "value": 1.512
+          "value": 1.496
         }
       ],
       "daily_path": [
@@ -1163,7 +1163,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 1.512,
+          "value": 1.496,
           "is_friday": false
         }
       ]
