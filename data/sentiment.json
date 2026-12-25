@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24 20:22 UTC",
+  "updated_at_utc": "2026-12-25 02:41 UTC",
   "indices": {
     "spx500": {
       "name": "SPX500",
@@ -1179,7 +1179,7 @@
       "unit": "pts",
       "direction": "down",
       "expectations": null,
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "note": "Stable household sentiment."
     },
     "real_rate": {
