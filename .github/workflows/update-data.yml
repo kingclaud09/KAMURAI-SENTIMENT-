@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 jobs:
   update-data:
@@ -39,6 +40,11 @@ jobs:
           if git diff --staged --quiet; then
             echo "No data changes to commit."
           else
-            git commit -m "Update macro sentiment data [skip ci]"
+            git commit -m "Update macro sentiment data"
             git push
           fi
+
+      - name: Republish site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds
