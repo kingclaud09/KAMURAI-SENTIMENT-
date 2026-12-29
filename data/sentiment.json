@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28 22:49 UTC",
+  "updated_at_utc": "2026-12-29 04:19 UTC",
   "indices": {
     "spx500": {
       "name": "SPX500",
@@ -1023,19 +1023,19 @@
       "status": "live",
       "unit": "ratio",
       "ma20": 1.471,
-      "vs_ma20_pct": 3.21,
+      "vs_ma20_pct": 2.96,
       "direction": "up",
       "note": "Above 20-day avg (1.471) = growth beating fear.",
-      "latest": 1.518,
+      "latest": 1.514,
       "latest_date": "2026-12-28",
       "prev_month_close": 1.49,
       "prev_month_date": "2026-11-30",
       "prev_week": 1.464,
       "prev_week_date": "2026-12-18",
-      "wow_abs": 0.055,
-      "wow_pct": 3.75,
-      "mtd_abs": 0.028,
-      "mtd_pct": 1.91,
+      "wow_abs": 0.05,
+      "wow_pct": 3.44,
+      "mtd_abs": 0.024,
+      "mtd_pct": 1.61,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -1060,7 +1060,7 @@
         {
           "label": "Latest",
           "date": "2026-12-28",
-          "value": 1.518
+          "value": 1.514
         }
       ],
       "monthly_history": [
@@ -1092,7 +1092,7 @@
         {
           "month": "2026-12",
           "date": "2026-12-28",
-          "value": 1.518
+          "value": 1.514
         }
       ],
       "daily_path": [
@@ -1193,7 +1193,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 1.518,
+          "value": 1.514,
           "is_friday": false
         }
       ]
@@ -1209,7 +1209,7 @@
       "unit": "pts",
       "direction": "down",
       "expectations": null,
-      "latest_date": "2026-12-28",
+      "latest_date": "2026-12-29",
       "note": "Stable household sentiment."
     },
     "real_rate": {
