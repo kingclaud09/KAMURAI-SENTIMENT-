@@ -1,21 +1,21 @@
 {
-  "updated_at_utc": "2026-12-29 04:19 UTC",
+  "updated_at_utc": "2026-12-30 02:53 UTC",
   "indices": {
     "spx500": {
       "name": "SPX500",
       "ticker": "^GSPC",
-      "day_pct": -0.16,
+      "day_pct": -0.34,
       "direction": "up",
-      "latest": 7418.97,
-      "latest_date": "2026-12-28",
+      "latest": 7393.4,
+      "latest_date": "2026-12-29",
       "prev_month_close": 7344.73,
       "prev_month_date": "2026-11-30",
-      "prev_week": 7301.33,
-      "prev_week_date": "2026-12-18",
-      "wow_abs": 117.64,
-      "wow_pct": 1.61,
-      "mtd_abs": 74.24,
-      "mtd_pct": 1.01,
+      "prev_week": 7349.16,
+      "prev_week_date": "2026-12-21",
+      "wow_abs": 44.24,
+      "wow_pct": 0.6,
+      "mtd_abs": 48.67,
+      "mtd_pct": 0.66,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -39,8 +39,8 @@
         },
         {
           "label": "Latest",
-          "date": "2026-12-28",
-          "value": 7418.97
+          "date": "2026-12-29",
+          "value": 7393.4
         }
       ],
       "monthly_history": [
@@ -71,8 +71,8 @@
         },
         {
           "month": "2026-12",
-          "date": "2026-12-28",
-          "value": 7418.97
+          "date": "2026-12-29",
+          "value": 7393.4
         }
       ],
       "daily_path": [
@@ -175,24 +175,29 @@
           "date": "2026-12-28",
           "value": 7418.97,
           "is_friday": false
+        },
+        {
+          "date": "2026-12-29",
+          "value": 7393.4,
+          "is_friday": false
         }
       ]
     },
     "nas100": {
       "name": "NAS100",
       "ticker": "^NDX",
-      "day_pct": -0.28,
+      "day_pct": -0.6,
       "direction": "up",
-      "latest": 27924.63,
-      "latest_date": "2026-12-28",
+      "latest": 27755.77,
+      "latest_date": "2026-12-29",
       "prev_month_close": 27065.43,
       "prev_month_date": "2026-11-30",
-      "prev_week": 27826.76,
-      "prev_week_date": "2026-12-18",
-      "wow_abs": 97.88,
-      "wow_pct": 0.35,
-      "mtd_abs": 859.21,
-      "mtd_pct": 3.17,
+      "prev_week": 27897.92,
+      "prev_week_date": "2026-12-21",
+      "wow_abs": -142.15,
+      "wow_pct": -0.51,
+      "mtd_abs": 690.34,
+      "mtd_pct": 2.55,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -216,8 +221,8 @@
         },
         {
           "label": "Latest",
-          "date": "2026-12-28",
-          "value": 27924.63
+          "date": "2026-12-29",
+          "value": 27755.77
         }
       ],
       "monthly_history": [
@@ -248,8 +253,8 @@
         },
         {
           "month": "2026-12",
-          "date": "2026-12-28",
-          "value": 27924.63
+          "date": "2026-12-29",
+          "value": 27755.77
         }
       ],
       "daily_path": [
@@ -352,24 +357,29 @@
           "date": "2026-12-28",
           "value": 27924.63,
           "is_friday": false
+        },
+        {
+          "date": "2026-12-29",
+          "value": 27755.77,
+          "is_friday": false
         }
       ]
     },
     "us30": {
       "name": "US30 Dow",
       "ticker": "^DJI",
-      "day_pct": -0.11,
+      "day_pct": -0.05,
       "direction": "down",
-      "latest": 50481.92,
-      "latest_date": "2026-12-28",
+      "latest": 50455.94,
+      "latest_date": "2026-12-29",
       "prev_month_close": 50823.73,
       "prev_month_date": "2026-11-30",
-      "prev_week": 49574.63,
-      "prev_week_date": "2026-12-18",
-      "wow_abs": 907.29,
-      "wow_pct": 1.83,
-      "mtd_abs": -341.81,
-      "mtd_pct": -0.67,
+      "prev_week": 49799.83,
+      "prev_week_date": "2026-12-21",
+      "wow_abs": 656.11,
+      "wow_pct": 1.32,
+      "mtd_abs": -367.79,
+      "mtd_pct": -0.72,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -393,8 +403,8 @@
         },
         {
           "label": "Latest",
-          "date": "2026-12-28",
-          "value": 50481.92
+          "date": "2026-12-29",
+          "value": 50455.94
         }
       ],
       "monthly_history": [
@@ -425,8 +435,8 @@
         },
         {
           "month": "2026-12",
-          "date": "2026-12-28",
-          "value": 50481.92
+          "date": "2026-12-29",
+          "value": 50455.94
         }
       ],
       "daily_path": [
@@ -529,24 +539,29 @@
           "date": "2026-12-28",
           "value": 50481.92,
           "is_friday": false
+        },
+        {
+          "date": "2026-12-29",
+          "value": 50455.94,
+          "is_friday": false
         }
       ]
     },
     "russell2000": {
       "name": "Russell 2000",
       "ticker": "^RUT",
-      "day_pct": -0.34,
+      "day_pct": -0.22,
       "direction": "down",
-      "latest": 2692.19,
-      "latest_date": "2026-12-28",
+      "latest": 2686.33,
+      "latest_date": "2026-12-29",
       "prev_month_close": 2751.26,
       "prev_month_date": "2026-11-30",
-      "prev_week": 2687.17,
-      "prev_week_date": "2026-12-18",
-      "wow_abs": 5.02,
-      "wow_pct": 0.19,
-      "mtd_abs": -59.07,
-      "mtd_pct": -2.15,
+      "prev_week": 2695.66,
+      "prev_week_date": "2026-12-21",
+      "wow_abs": -9.33,
+      "wow_pct": -0.35,
+      "mtd_abs": -64.93,
+      "mtd_pct": -2.36,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -570,8 +585,8 @@
         },
         {
           "label": "Latest",
-          "date": "2026-12-28",
-          "value": 2692.19
+          "date": "2026-12-29",
+          "value": 2686.33
         }
       ],
       "monthly_history": [
@@ -602,8 +617,8 @@
         },
         {
           "month": "2026-12",
-          "date": "2026-12-28",
-          "value": 2692.19
+          "date": "2026-12-29",
+          "value": 2686.33
         }
       ],
       "daily_path": [
@@ -706,6 +721,11 @@
           "date": "2026-12-28",
           "value": 2692.19,
           "is_friday": false
+        },
+        {
+          "date": "2026-12-29",
+          "value": 2686.33,
+          "is_friday": false
         }
       ]
     }
@@ -732,21 +752,21 @@
       "source": "FRED (BAMLH0A0HYM2)",
       "status": "live",
       "unit": "%",
-      "mtd_bps": -7.0,
-      "wow_bps": -18.0,
+      "mtd_bps": -8.0,
+      "wow_bps": -13.0,
       "direction": "down",
       "warning_50bps": false,
       "note": "Tightening spread = relaxed credit.",
-      "latest": 3.53,
-      "latest_date": "2026-12-24",
+      "latest": 3.52,
+      "latest_date": "2026-12-28",
       "prev_month_close": 3.6,
       "prev_month_date": "2026-11-30",
-      "prev_week": 3.71,
-      "prev_week_date": "2026-12-17",
-      "wow_abs": -0.18,
-      "wow_pct": -4.85,
-      "mtd_abs": -0.07,
-      "mtd_pct": -1.94,
+      "prev_week": 3.65,
+      "prev_week_date": "2026-12-18",
+      "wow_abs": -0.13,
+      "wow_pct": -3.56,
+      "mtd_abs": -0.08,
+      "mtd_pct": -2.22,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -770,8 +790,8 @@
         },
         {
           "label": "Latest",
-          "date": "2026-12-24",
-          "value": 3.53
+          "date": "2026-12-28",
+          "value": 3.52
         }
       ],
       "monthly_history": [
@@ -802,8 +822,8 @@
         },
         {
           "month": "2026-12",
-          "date": "2026-12-24",
-          "value": 3.53
+          "date": "2026-12-28",
+          "value": 3.52
         }
       ],
       "daily_path": [
@@ -900,6 +920,11 @@
         {
           "date": "2026-12-24",
           "value": 3.53,
+          "is_friday": false
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3.52,
           "is_friday": false
         }
       ]
@@ -1022,20 +1047,20 @@
       "source": "Yahoo Finance (HG=F / GC=F)",
       "status": "live",
       "unit": "ratio",
-      "ma20": 1.471,
-      "vs_ma20_pct": 2.96,
+      "ma20": 1.472,
+      "vs_ma20_pct": 4.09,
       "direction": "up",
-      "note": "Above 20-day avg (1.471) = growth beating fear.",
-      "latest": 1.514,
-      "latest_date": "2026-12-28",
+      "note": "Above 20-day avg (1.472) = growth beating fear.",
+      "latest": 1.532,
+      "latest_date": "2026-12-29",
       "prev_month_close": 1.49,
       "prev_month_date": "2026-11-30",
-      "prev_week": 1.464,
-      "prev_week_date": "2026-12-18",
-      "wow_abs": 0.05,
-      "wow_pct": 3.44,
-      "mtd_abs": 0.024,
-      "mtd_pct": 1.61,
+      "prev_week": 1.49,
+      "prev_week_date": "2026-12-21",
+      "wow_abs": 0.043,
+      "wow_pct": 2.86,
+      "mtd_abs": 0.042,
+      "mtd_pct": 2.83,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -1059,8 +1084,8 @@
         },
         {
           "label": "Latest",
-          "date": "2026-12-28",
-          "value": 1.514
+          "date": "2026-12-29",
+          "value": 1.532
         }
       ],
       "monthly_history": [
@@ -1091,8 +1116,8 @@
         },
         {
           "month": "2026-12",
-          "date": "2026-12-28",
-          "value": 1.514
+          "date": "2026-12-29",
+          "value": 1.532
         }
       ],
       "daily_path": [
@@ -1193,7 +1218,12 @@
         },
         {
           "date": "2026-12-28",
-          "value": 1.514,
+          "value": 1.497,
+          "is_friday": false
+        },
+        {
+          "date": "2026-12-29",
+          "value": 1.532,
           "is_friday": false
         }
       ]
@@ -1209,7 +1239,7 @@
       "unit": "pts",
       "direction": "down",
       "expectations": null,
-      "latest_date": "2026-12-29",
+      "latest_date": "2026-12-30",
       "note": "Stable household sentiment."
     },
     "real_rate": {
@@ -1219,21 +1249,21 @@
       "status": "live",
       "unit": "%",
       "nominal_10y": 5.04,
-      "expectations_10y": 2.17,
-      "expectations_mtd_bps": 2.0,
+      "expectations_10y": 2.18,
+      "expectations_mtd_bps": 3.0,
       "mtd_bps": 9.0,
-      "wow_bps": 1.0,
+      "wow_bps": 3.0,
       "direction": "up",
       "expectations_warning": false,
-      "note": "Nominal 5.04% - Real 2.87% | Expectations 2.17% (+2.0bps MTD).",
+      "note": "Nominal 5.04% - Real 2.87% | Expectations 2.18% (+3.0bps MTD).",
       "latest": 2.87,
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-28",
       "prev_month_close": 2.78,
       "prev_month_date": "2026-11-30",
-      "prev_week": 2.86,
-      "prev_week_date": "2026-12-17",
-      "wow_abs": 0.01,
-      "wow_pct": 0.35,
+      "prev_week": 2.84,
+      "prev_week_date": "2026-12-18",
+      "wow_abs": 0.03,
+      "wow_pct": 1.06,
       "mtd_abs": 0.09,
       "mtd_pct": 3.24,
       "weekly_path": [
@@ -1259,7 +1289,7 @@
         },
         {
           "label": "Latest",
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "value": 2.87
         }
       ],
@@ -1291,7 +1321,7 @@
         },
         {
           "month": "2026-12",
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "value": 2.87
         }
       ],
@@ -1388,6 +1418,11 @@
         },
         {
           "date": "2026-12-24",
+          "value": 2.87,
+          "is_friday": false
+        },
+        {
+          "date": "2026-12-28",
           "value": 2.87,
           "is_friday": false
         }
