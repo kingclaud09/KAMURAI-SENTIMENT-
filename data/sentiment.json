@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01 02:59 UTC",
+  "updated_at_utc": "2027-01-02 02:47 UTC",
   "indices": {
     "spx500": {
       "name": "SPX500",
@@ -207,7 +207,7 @@
       "wow_abs": -600.68,
       "wow_pct": -2.16,
       "mtd_abs": 198.93,
-      "mtd_pct": 0.74,
+      "mtd_pct": 0.73,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -1107,20 +1107,20 @@
       "source": "Yahoo Finance (HG=F / GC=F)",
       "status": "live",
       "unit": "ratio",
-      "ma20": 1.48,
-      "vs_ma20_pct": 13.47,
+      "ma20": 1.479,
+      "vs_ma20_pct": 12.45,
       "direction": "up",
-      "note": "Above 20-day avg (1.48) = growth beating fear.",
-      "latest": 1.679,
+      "note": "Above 20-day avg (1.479) = growth beating fear.",
+      "latest": 1.663,
       "latest_date": "2026-12-31",
       "prev_month_close": 1.49,
       "prev_month_date": "2026-11-30",
       "prev_week": 1.495,
       "prev_week_date": "2026-12-23",
-      "wow_abs": 0.184,
-      "wow_pct": 12.29,
-      "mtd_abs": 0.189,
-      "mtd_pct": 12.69,
+      "wow_abs": 0.168,
+      "wow_pct": 11.22,
+      "mtd_abs": 0.173,
+      "mtd_pct": 11.62,
       "weekly_path": [
         {
           "label": "Prev Month",
@@ -1145,7 +1145,7 @@
         {
           "label": "Latest",
           "date": "2026-12-31",
-          "value": 1.679
+          "value": 1.663
         }
       ],
       "monthly_history": [
@@ -1177,7 +1177,7 @@
         {
           "month": "2026-12",
           "date": "2026-12-31",
-          "value": 1.679
+          "value": 1.663
         }
       ],
       "daily_path": [
@@ -1293,7 +1293,7 @@
         },
         {
           "date": "2026-12-31",
-          "value": 1.679,
+          "value": 1.663,
           "is_friday": false
         }
       ]
@@ -1302,14 +1302,14 @@
       "name": "Consumer Confidence",
       "frequency": "Monthly (Last Tuesday)",
       "source": "The Conference Board",
-      "status": "cached (HTTPError)",
+      "status": "live",
       "latest": 92.2,
       "previous": 102.4,
       "change": -10.2,
       "unit": "pts",
       "direction": "down",
       "expectations": null,
-      "latest_date": "2026-12-31",
+      "latest_date": "2027-01-02",
       "note": "Stable household sentiment."
     },
     "real_rate": {
